@@ -4,9 +4,11 @@
 
 **Technical Project Manager–track** · Next.js / TypeScript · Tunis
 
-I ship AI product UIs and run the delivery around them — admin, auth, dashboards, sprint operating system.
+I ship AI product UIs and run the delivery around them — admin, auth, dashboards, and the sprint operating system.
 
 [LinkedIn](https://www.linkedin.com/in/ashwek-werghi-4193291b9) · [Email](mailto:werghiachwek90@gmail.com)
+
+`English` · `Français` · `العربية`
 
 <br />
 
@@ -21,25 +23,44 @@ I ship AI product UIs and run the delivery around them — admin, auth, dashboar
 
 ---
 
-**Now** — Full-Stack Engineer + Scrum / delivery at Seneca Innovation Center (Decentral AI)  
-**Open to** — Technical Project Manager · Technical Delivery · Senior Frontend (hybrid / remote, visa or relocation)
+| | |
+| --- | --- |
+| **Now** | Full-Stack Engineer + Scrum / delivery at Seneca Innovation Center (Decentral AI) |
+| **Open to** | Technical Project Manager · Technical Delivery · Senior Frontend — hybrid / remote, visa or relocation |
+| **Contributing** | [Refine](https://github.com/refinedev/refine) (admin / dashboards) · next: [Vercel AI SDK](https://github.com/vercel/ai) |
 
-### What I own
+### How I run delivery
 
-- Frontend lead across concurrent AI streams — platform admin, sports analytics, client delivery
-- Scrum Master practice: planning, backlog, Definition of Done, multi-board reporting
-- Release quality: Playwright + unit coverage on the paths that actually ship
+<table>
+  <tr>
+    <td width="25%"><strong>Ready</strong><br />Stories have AC, owner, and a dependency before they enter the sprint.</td>
+    <td width="25%"><strong>Visible</strong><br />Multi-board status — one picture across products, not a Slack dump.</td>
+    <td width="25%"><strong>Gated</strong><br />Definition of Done and a Playwright path on the flow that ships.</td>
+    <td width="25%"><strong>Unblocked</strong><br />Named owner + date. Cut undefined scope instead of carrying Red.</td>
+  </tr>
+</table>
 
 ### Selected work
 
-| Product | What I did |
-| --- | --- |
-| Decentral AI platform | Admin, evaluation history, user / department management, test gate |
-| MotivOS (automotive AI) | Frontend lead — admin, auth, user-management UI toward go-live |
-| Beat AI | Game flow, auth, results, leaderboard |
-| KnowRisk (Knowlepsy) | Clinical analytics frontend — Next.js, Chart.js |
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=werghi-ashwek&show_icons=true&hide_title=true&hide_border=true&count_private=true&title_color=5A4D41&icon_color=867C70&text_color=3D3530&bg_color=F7F4EF" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=werghi-ashwek&layout=compact&hide_border=true&hide_title=true&langs_count=6&title_color=5A4D41&text_color=3D3530&bg_color=F7F4EF" alt="Top languages" />
-</div>
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Decentral AI platform</strong><br />
+      Admin, evaluation history, user / department management. Playwright + unit coverage on release paths.
+    </td>
+    <td width="50%">
+      <strong>MotivOS — automotive AI</strong><br />
+      Frontend lead: admin, auth, user-management UI. Owned the functional-test gate toward go-live.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Beat AI</strong><br />
+      Sports-analytics product UI — game flow, auth, results, leaderboard, share, trial.
+    </td>
+    <td>
+      <strong>KnowRisk — Knowlepsy</strong><br />
+      Clinical analytics frontend for hospitals. Next.js, Chart.js, stakeholder dashboards.
+    </td>
+  </tr>
+</table>
