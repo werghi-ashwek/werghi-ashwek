@@ -20,5 +20,3 @@ Technical Project Manager–track engineer in Tunis. I ship **Next.js / TypeScri
 | MotivOS (automotive AI client) | Frontend lead — admin, auth, user-management UI, functional-test gate |
 | Beat AI | Game flow, auth, results, leaderboard |
 | KnowRisk (Knowlepsy) | Clinical analytics frontend — Next.js, Chart.js |
-
-School and tutorial repos are archived. New public work will be contributions to tools I use in this stack (starting with [Refine](https://github.com/refinedev/refine) and the [Vercel AI SDK](https://github.com/vercel/ai)).
