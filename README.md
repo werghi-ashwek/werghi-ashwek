@@ -2,8 +2,7 @@
 
 Technical Project Manager–track engineer in Tunis. I ship **Next.js / TypeScript** product UIs and run Agile delivery on AI products.
 
-**Now:** Full-Stack Engineer + Scrum / delivery at Seneca Innovation Center (Decentral AI)  
-**Open to:** Technical Project Manager · Technical Delivery · Senior Frontend — hybrid/remote, visa / relocation
+**Now:** Full-Stack Engineer + Scrum / delivery at Seneca Innovation Center   
 
 [LinkedIn](https://www.linkedin.com/in/ashwek-werghi-4193291b9) · [Portfolio](https://werghi-ashwek.github.io/Personal-Portfolio/) · [werghiachwek90@gmail.com](mailto:werghiachwek90@gmail.com)
 
