@@ -12,12 +12,11 @@ I ship AI product UIs and run the delivery around them — admin, auth, dashboar
 
 <br />
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://skillicons.dev/icons?i=nextjs,ts,react,nodejs,nestjs,tailwind,redux,postgres,docker,git" alt="Next.js TypeScript React Node NestJS Tailwind Redux Postgres Docker Git" />
+
+<br /><br />
+
+<img src="https://skillicons.dev/icons?i=js,html,css,figma,github,linux" alt="JavaScript HTML CSS Figma GitHub Linux" />
 
 </div>
 
@@ -25,7 +24,7 @@ I ship AI product UIs and run the delivery around them — admin, auth, dashboar
 
 | | |
 | --- | --- |
-| **Now** | Full-Stack Engineer + Scrum / delivery at Seneca Innovation Center (Decentral AI) |
+| **Now** | Frontend lead + Scrum / delivery on concurrent AI product streams |
 | **Open to** | Technical Project Manager · Technical Delivery · Senior Frontend — hybrid / remote, visa or relocation |
 | **Contributing** | [Refine](https://github.com/refinedev/refine) (admin / dashboards) · next: [Vercel AI SDK](https://github.com/vercel/ai) |
 
@@ -40,27 +39,31 @@ I ship AI product UIs and run the delivery around them — admin, auth, dashboar
   </tr>
 </table>
 
-### Selected work
+### What I build
 
 <table>
   <tr>
     <td width="50%">
-      <strong>Decentral AI platform</strong><br />
-      Admin, evaluation history, user / department management. Playwright + unit coverage on release paths.
+      <strong>Platform admin &amp; identity</strong><br />
+      User / department management, auth, onboarding, and evaluation history in Next.js + TypeScript.
     </td>
     <td width="50%">
-      <strong>MotivOS — automotive AI</strong><br />
-      Frontend lead: admin, auth, user-management UI. Owned the functional-test gate toward go-live.
+      <strong>Client delivery programs</strong><br />
+      Frontend lead on a multi-person squad: MVP scope, architecture notes, and an end-to-end test gate.
     </td>
   </tr>
   <tr>
     <td>
-      <strong>Beat AI</strong><br />
-      Sports-analytics product UI — game flow, auth, results, leaderboard, share, trial.
+      <strong>Product analytics UIs</strong><br />
+      Game / results / leaderboard flows, API contract alignment, recovery from blocked delivery.
     </td>
     <td>
-      <strong>KnowRisk — Knowlepsy</strong><br />
-      Clinical analytics frontend for hospitals. Next.js, Chart.js, stakeholder dashboards.
+      <strong>Data dashboards</strong><br />
+      Stakeholder-facing charts and clinical / forecast comparator UIs (Chart.js, shared component libraries).
     </td>
   </tr>
 </table>
+
+### Stack I use daily
+
+`Next.js` · `TypeScript` · `React` · `NestJS` · `Playwright` · `Jira` · `Confluence` · `REST` · `Tailwind` · `Figma`
