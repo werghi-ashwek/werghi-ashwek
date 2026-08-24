@@ -25,7 +25,6 @@ I ship AI product UIs and run the delivery around them — admin, auth, dashboar
 | | |
 | --- | --- |
 | **Now** | Frontend lead + Scrum / delivery on concurrent AI product streams |
-| **Open to** | Technical Project Manager · Technical Delivery · Senior Frontend — hybrid / remote, visa or relocation |
 | **Contributing** | [Refine](https://github.com/refinedev/refine) (admin / dashboards) · next: [Vercel AI SDK](https://github.com/vercel/ai) |
 
 ### How I run delivery
