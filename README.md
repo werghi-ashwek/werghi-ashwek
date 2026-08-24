@@ -6,7 +6,7 @@
 
 I ship AI product UIs and run the delivery around them — admin, auth, dashboards, sprint operating system.
 
-[LinkedIn](https://www.linkedin.com/in/ashwek-werghi-4193291b9) · [Portfolio](https://werghi-ashwek.github.io/Personal-Portfolio/) · [Email](mailto:werghiachwek90@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ashwek-werghi-4193291b9) · [Email](mailto:werghiachwek90@gmail.com)
 
 <br />
 
